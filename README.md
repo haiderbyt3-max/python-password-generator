@@ -39,7 +39,7 @@ Password-Generator/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/haiderbyt3-max
+git clone https://github.com/YOUR-USERNAME/python-password-generator.git
 ```
 
 **2. Navigate to the project directory**
@@ -84,7 +84,7 @@ This project uses Python's `secrets` module instead of the standard `random` mod
 
 **Haider Ali**
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: https://github.com/haiderbyt3-max
 
 ## 📜 License
 
